@@ -72,11 +72,11 @@ export default function TabLayout() {
       />
 
       <Tabs.Screen
-        name="settings"
+        name="profile"
         options={{
-          title: "Settings",
+          title: "Profile ",
           tabBarIcon: ({ color, size }) => (
-            <Feather name="settings" color={color} size={size} />
+            <Ionicons  name="person-outline" color={color} size={size} />
           ),
         }}
       />
