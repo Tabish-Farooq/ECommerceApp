@@ -5,6 +5,7 @@ const MainStack = () => {
   return (
     <Stack screenOptions={{headerShown:false}}>
         <Stack.Screen name='getStarted'/>
+        <Stack.Screen name='eachItemDesc'/>
     </Stack>
   )
 }
